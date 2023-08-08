@@ -2,7 +2,7 @@
 
 ### Getting Started
 
-* [Installation and Setup](//github.com/avonderluft/occams/wiki/Docs:-Installation-and-Setup)
+* [Installation and Setup](//github.com/avonderluft/occams/wiki/Installation-and-Setup)
 * [Quick Start Guide](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Quick-Start-Guide)
 
 ### Managing Content
