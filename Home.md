@@ -10,7 +10,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 ### Getting Started
 
 * [Installation and Setup](//github.com/avonderluft/occams/wiki/Installation-and-Setup)
-* [Quick Start Guide](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Quick-Start-Guide)
+* [Quick Start Guide](//github.com/avonderluft/occams/wiki/Quick-Start-Guide)
 
 ### Managing Content
 
