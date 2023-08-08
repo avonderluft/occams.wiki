@@ -1,4 +1,7 @@
-## Occams - Rails CMS Engine, a revival of [ComfortableMexicanSofa](https://github.com/comfy/comfortable-mexican-sofa)
+## Occams - Rails CMS Engine
+
+a revival of [ComfortableMexicanSofa](https://github.com/comfy/comfortable-mexican-sofa)  
+NOTE: Docs here are in the process of being copied from the Comfy wiki, and updated for Occams.
 
 ### Getting Started
 
