@@ -1,9 +1,9 @@
 ## Dependencies
 
-* Rails 6, 7
+* Rails 6.1 - 7.0+
 * File attachments are handled by [ActiveStorage](https://github.com/rails/rails/tree/master/activestorage). You will need to copy over database migrations by running
   `rails active_storage:install`
-* To resize attached images you'll need to have [ImageMagic](http://www.imagemagick.org/script/download.php) installed.
+* To resize attached images you'll need to have [ImageMagic](http://www.imagemagick.org/script/download.php) installed, or [libvps](https://github.com/libvips/libvips) on Rails 7
 * Pagination is handled by either [Kaminari](https://github.com/kaminari/kaminari) or [WillPaginate](https://github.com/mislav/will_paginate). Make sure you have one
   defined in your Gemfile.
 
