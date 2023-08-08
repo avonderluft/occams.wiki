@@ -1,9 +1,11 @@
 ## Occams - a Rails CMS Engine
 
-### Prefer Simplicity
-
 a revival of [ComfortableMexicanSofa](https://github.com/comfy/comfortable-mexican-sofa)  
 NOTE: Docs here are in the process of being copied from the Comfy wiki, and updated for Occams.
+
+### Prefer Simplicity
+
+ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.org/wiki/Occam%27s_razor) - for this Rails-based Content Management System endeavors to follow the principle that the preferred solution is that which is simplest and built with the smallest possible set of components.
 
 ### Getting Started
 
