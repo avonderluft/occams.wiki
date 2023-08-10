@@ -20,7 +20,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Pages](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Pages)
 * [Snippets](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Snippets)
 * [Files](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Files)
-* [Content Tags](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Content-Tags)
+* [Content Tags](//github.com/avonderluft/occams/wiki/Content-Tags)
   * [Text, TextArea, Wysiwyg and Markdown](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Content-Tags#text-textarea-wysiwyg-and-markdown)
   * [Number](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Content-Tags#number)
   * [Date and Datetime](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Content-Tags#date-and-datetime)
