@@ -28,8 +28,8 @@ When page is rendered, tags are replaced with content that you defined.
 
 In most cases you'll want to use stylesheets/javascripts and general html layout
 that you already have in your application. For that it's enough to select an
-*App Layout*. It will be listed as a file that is found in `/views/layouts` when you edit a layout in Sofa.
-This way you limit exposure of what can be managed in Sofa. Let's say your
+*App Layout*. It will be listed as a file that is found in `/views/layouts` when you edit a layout in Occams.
+This way you limit exposure of what can be managed in Occams. Let's say your
 application layout is `application.html.haml`:
 
 ```html
@@ -83,14 +83,14 @@ if you so desire.
 
 ### CSS and JS
 
-You can manage CSS right here in Sofa. Helps in those cases when you need to
+You can manage CSS right here in Occams. Helps in those cases when you need to
 move that logo 2px to the left without redeploying the application. The trick is
 to somehow link that resource to the page. You'll notice that you have routes
 available:
 
 ```
-comfy_cms_render_css  GET /cms-css/:site_id/:identifier(/:cache_buster)(.:format)
-comfy_cms_render_js   GET /cms-js/:site_id/:identifier(/:cache_buster)(.:format)
+occams_cms_render_css  GET /cms-css/:site_id/:identifier(/:cache_buster)(.:format)
+occams_cms_render_js   GET /cms-js/:site_id/:identifier(/:cache_buster)(.:format)
 
 ```
 
@@ -117,6 +117,6 @@ like so:
 If you use application layout, this is how you'd link assets:
 
 ```ruby
-  = stylesheet_link_tag comfy_cms_render_css_path(@cms_site.id, @cms_layout.identifier)
-  = javascript_include_tag comfy_cms_render_js_path(@cms_site.id, @cms_layout.identifier)
+  = stylesheet_link_tag occams_cms_render_css_path(@cms_site.id, @cms_layout.identifier)
+  = javascript_include_tag occams_cms_render_js_path(@cms_site.id, @cms_layout.identifier)
 ```
