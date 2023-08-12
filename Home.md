@@ -41,7 +41,6 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 
 ### How-Tos
 
-* [Upgrading CMS from 1.12 to 2.0](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Upgrade-CMS-From-1.12-to-2.0)
 * [Changing Default Authentication](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Changing-Default-Authentication)
 * [Creating navigation from pages](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Creating-navigation-from-pages)
 * [Reusing Admin Area](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Reusing-Admin-Area)
@@ -60,11 +59,3 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 ### Plugins
 * [ComfyBlog](https://github.com/comfy/comfy-blog) - Simple blog management engine
 * [ComfyArchive](https://github.com/DiscoveryMap/comfy-archive) - Chronological & categorical archive sections
-
-### Documentation for old versions
-To access documentation for CMS prior to version 2.0 it's best to checkout wiki locally:
-```
-git clone https://github.com/comfy/comfortable-mexican-sofa.wiki.git
-cd comfortable-mexican-sofa.wiki
-git checkout 9c0f79fcec13cf7f62a7bf3be0c45fa6451f96d8
-```
