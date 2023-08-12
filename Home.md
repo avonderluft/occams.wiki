@@ -17,7 +17,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Overview](//github.com/avonderluft/occams/wiki/Overview)
 * [Sites](//github.com/avonderluft/occams/wiki/Sites)
 * [Layouts](//github.com/avonderluft/occams/wiki/Layouts)
-* [Pages](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Pages)
+* [Pages](//github.com/avonderluft/occams/Pages)
 * [Snippets](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Snippets)
 * [Files](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Files)
 * [Content Tags](//github.com/avonderluft/occams/wiki/Content-Tags)
