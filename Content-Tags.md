@@ -61,10 +61,10 @@ this editor will create a *File* tagged as "wysiwyg". This allows creating
 attachments to a non-persisted record. However, take care with removing those
 files as you can't really tell if any pages actually use them.
 
-Redactor 10.2.5 is a premium editor that has OEM license that allows it to be
-used on apps that utilize ComfortableMexicanSofa. While it's not the most current
-Redactor, it's the only one I have licence to bundle. But it's great and works
-great.
+Redactor 10.2.5 is a premium editor with an OEM license that allows it to be
+used on apps that utilize ComfortableMexicanSofa on which Occams is based. Though
+this version of Redactor is deprecated, ComfortableMexicanSofa has the licence 
+to bundle it.  It works.
 
 ```
 {{ cms:markdown example }}
@@ -96,7 +96,7 @@ You can change how datetime is rendered by passing a non-blank `strftime` option
 ```
 {{ cms:datetime example, strftime: "at %I:%M%p" }}
 ```
-Suppressing rendering with `render: false` is supported from https://github.com/comfy/comfortable-mexican-sofa/commit/5f3b1d93235ef0153ddcca3797a05a9df0697e30 on.
+Suppressing rendering with `render: false` is supported.
 
 ### Checkbox
 
@@ -129,6 +129,8 @@ This tag accepts several options. Let's go through them:
 - `resize`, `gravity`, `crop` - Only applicable for image variants. These are
   transform options that are passed into ImageMagick via ActiveStorage.
 - `class` - html class attribute for the image or link
+
+Note: not all the parameters above may work on Rails 7 or greater.  This documentation needs to validated / updated.
 
 ```
 {{ cms:files example }}
@@ -191,6 +193,7 @@ your_locale:
 ```
 
 ## Other Tags
+
 ### Snippet
 
 ```
@@ -200,7 +203,8 @@ Snippet tags are bits of reusable content that can be used anywhere. Imagine
 creating content like a sharing widget, or business address that you want to
 randomly use across your site.
 
-They are managed in *Snippets* section of the admin area.
+They are managed in *Snippets* section of the admin area.  You have the option
+of writing your snippets in Markdown by checking the 'Markdown' checkbox.
 
 ### Helper
 
