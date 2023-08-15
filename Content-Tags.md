@@ -294,7 +294,7 @@ This tag will be converted to:
 
 To customize your player style, add a 'audioplayer' class to your CSS, e.g
 
-```
+```css
 .audioplayer
   border-radius: 6px
   height: 22px
@@ -306,7 +306,7 @@ To customize your player style, add a 'audioplayer' class to your CSS, e.g
 and/or pass in style overrides with the 'style' parameter, e.g. 
 
 ```
-#   {{ cms:audio "path/to/audio", style: "height: 22px; width: 80%" }}
+{{ cms:audio "path/to/audio", style: "height: 22px; width: 80%" }}
 ```
 
 
