@@ -295,11 +295,12 @@ This tag will be converted to:
 To customize your player style, add an 'audioplayer' class to your CSS, e.g
 
 ```css
-.audioplayer
-  border-radius: 6px
-  height: 22px
-  width: 60%
-  margin: 2px 0 2px 8px
+.audioplayer {
+  border-radius: 6px;
+  height: 22px;
+  width: 60%;
+  margin: 2px 0 2px 8px;
+}
 ```
 
 and/or pass in style overrides with the 'style' parameter, e.g. 
