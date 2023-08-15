@@ -16,6 +16,7 @@
 * [{{ cms:file_link }}](#filelink)
 * [{{ cms:page_file_link }}](#pagefilelink)
 * [{{ cms:asset }}](#asset)
+* [{{ cms:audio }}](#audio)
 
 Content tags have this structure: `{{ cms:tag_name params }}`. Always wrapped
 with double curly brakets: `{{ }}`. Always starts with `cms:`. Immediately
@@ -276,3 +277,36 @@ of the Layout's CSS/JS fields into a page.
 
 `type` is either `css` or `js`. `as` can be ommited and only URL will be
 rendered out.
+
+### Audio
+
+This tag renders an HTML5 audio player.  Mileage may vary with different browsers and audio file formats.
+
+```
+{{ cms:audio "path/to/audio" }}
+```
+
+This tag will be converted to:
+
+```html
+<audio controls src="path/to/audio"></audio
+```
+
+To customize your player style, add a 'audioplayer' class to your CSS, e.g
+
+```
+.audioplayer
+  border-radius: 6px
+  height: 22px
+  width: 60%
+  margin: 2px 0 2px 8px
+  padding: 0
+```
+
+and/or pass in style overrides with the 'style' parameter, e.g. 
+
+```
+#   {{ cms:audio "path/to/audio", style: "height: 22px; width: 80%" }}
+```
+
+
