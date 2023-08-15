@@ -292,7 +292,7 @@ This tag will be converted to:
 <audio controls src="path/to/audio"></audio
 ```
 
-To customize your player style, add a 'audioplayer' class to your CSS, e.g
+To customize your player style, add an 'audioplayer' class to your CSS, e.g
 
 ```css
 .audioplayer
@@ -300,7 +300,6 @@ To customize your player style, add a 'audioplayer' class to your CSS, e.g
   height: 22px
   width: 60%
   margin: 2px 0 2px 8px
-  padding: 0
 ```
 
 and/or pass in style overrides with the 'style' parameter, e.g. 
