@@ -37,7 +37,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Revisions](//github.com/avonderluft/occams/wiki/Revisions)
 * [Categories](//github.com/avonderluft/occams/wiki/Categories)
 * [CMS Seeds](//github.com/avonderluft/occams/wiki/CMS-Seeds)
-* [CMS View Helpers](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-CMS-View-Helpers)
+* [CMS View Helpers](//github.com/avonderluft/occams/wiki/CMS-View-Helpers)
 * [CMS Render Methods](//github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-CMS-Render-Methods)
 
 ### How-Tos
