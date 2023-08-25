@@ -42,7 +42,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 
 ### How-Tos
 
-* [Changing Default Authentication](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Changing-Default-Authentication)
+* [Changing Default Authentication](//github.com/avonderluft/occams/wiki/HowTo:-Changing-Default-Authentication)
 * [Creating navigation from pages](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Creating-navigation-from-pages)
 * [Reusing Admin Area](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Reusing-Admin-Area)
 * [Creating Custom Content Tag](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Creating-Custom-Content-Tag)
