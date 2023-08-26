@@ -1,4 +1,19 @@
-Sometimes you want to render your regular app objects like a Occams::Cms::Page. Enter the Occams::Cms::WithFragments concern.
+Sometimes you want to render your regular app objects like a Occams::Cms::Page. Enter the Occams::Cms::WithFragments concern. (Note: This used to be called cms_manageable, but with the release of comfy 2.0, has been converted into a concern.)
+
+An example from the previous implementation of this feature as cms_manageable:
+````
+class BoringModel < ActiveRecord::Base
+
+  validates :is_awesome, presence: true
+
+  cms_manageable
+
+  # Your job to figure out a nice way to handle this...
+  def layout
+    Cms::Layout.new(content: "<p>{{ cms:page:random_content }}</p>")
+  end
+
+end
 
 # Let's assume we have an instance of our BoringModel
 boring_model = BoringModel.first
