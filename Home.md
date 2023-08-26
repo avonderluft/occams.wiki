@@ -53,7 +53,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Upgrading Redactor Wysiwyg](//github.com/avonderluft/occams/wiki/HowTo:-Upgrading-Redactor-Wysiwyg)
 * [Render Non-Occams Models as Pages](//github.com/avonderluft/occams/wiki/HowTo:-Render-Non-Occams-Models-as-Pages)
 * [Handle SVG File Uploads](//github.com/avonderluft/occams/wiki/HowTo:-Handle-SVG-File-Uploads)
-* [Use CMS For Your Root URL](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Use-CMS-For-Your-Root-URL)
+* [Use CMS For Your Root URL](//github.com/avonderluft/occams/wiki/HowTo:-Use-CMS-For-Your-Root-URL)
 * [Minimal Fixtures For Testing](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Minimal-Fixtures-For-Testing)
 
 ### Plugins
