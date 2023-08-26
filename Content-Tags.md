@@ -332,14 +332,13 @@ To customize your breadcrumbs style, add a 'breadcrumbs' id to your CSS, e.g
 }
 ```
 
+and/or pass in style overrides with the 'style' parameter, as above.
+
 This will render, e.g.
 
 ```html
 <div id="breadcrumbs"><a href=/>Home</a> &raquo; <a href=/poiemata>Poiemata</a> &raquo; The Good Shepherd</div>
 ```
-
-and/or pass in style overrides with the 'style' parameter, as above.
-
 
 ### Siblings
 
