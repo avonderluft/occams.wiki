@@ -308,5 +308,33 @@ and/or pass in style overrides with the 'style' parameter, e.g.
 ```
 {{ cms:audio "path/to/audio", style: "height: 22px; width: 80%" }}
 ```
+### Breadcrumbs
 
+A navigation tag for rendering breadcrumb links to current page.
+
+```
+{{ cms:breadcrumbs }}
+# or, with optional style parameter:
+{{ cms:breadcrumbs style: "font-weight: bold" }}
+```
+
+To customize your breadcrumbs style, add a 'breadcrumbs' id to your CSS, e.g
+
+```cms
+#breadcrumbs {
+  color: #006633;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 105%;
+  font-weight: bold;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-style: italic;
+}
+```
+# and/or pass in style overrides with the 'style' parameter, as above
+
+
+### Siblings
+
+Another navigation tag
 
