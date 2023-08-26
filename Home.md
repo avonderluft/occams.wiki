@@ -57,5 +57,8 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Minimal Fixtures For Testing](//github.com/avonderluft/occams/wiki/HowTo:-Minimal-Fixtures-For-Testing)
 
 ### Plugins
+
+These were written for ComfortableMexicanSofa. They may also work with Occams, though some modifications may  be needed.
+
 * [ComfyBlog](https://github.com/comfy/comfy-blog) - Simple blog management engine
 * [ComfyArchive](https://github.com/DiscoveryMap/comfy-archive) - Chronological & categorical archive sections
