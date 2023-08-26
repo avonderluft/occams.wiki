@@ -17,6 +17,8 @@
 * [{{ cms:page_file_link }}](#pagefilelink)
 * [{{ cms:asset }}](#asset)
 * [{{ cms:audio }}](#audio)
+* [{{ cms:breadcrumbs }}](#breadcrumbs)
+* [{{ cms:siblings }}](#siblings)
 
 Content tags have this structure: `{{ cms:tag_name params }}`. Always wrapped
 with double curly brakets: `{{ }}`. Always starts with `cms:`. Immediately
