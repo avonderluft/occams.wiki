@@ -47,7 +47,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Reusing Admin Area](//github.com/avonderluft/occams/wiki/HowTo:-Reusing-Admin-Area)
 * [Creating Custom Content Tag](//github.com/avonderluft/occams/wiki/HowTo:-Creating-Custom-Content-Tag)
 * [Password protecting pages](//github.com/avonderluft/occams/wiki/HowTo:-Password-protecting-pages)
-* [Using CacheSweeper to Inform Updates or to Clear Caches](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Using-CacheSweeper-to-Inform-Updates-or-to-Clear-Caches)
+* [Using CacheSweeper to Inform Updates or to Clear Caches](//github.com/avonderluft/occams/wiki/HowTo:-Using-CacheSweeper-to-Inform-Updates-or-to-Clear-Caches)
 * [Fixing inaccessible routes](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Fix-Inaccessible-Routes)
 * [Devise CanCan Authentication/Authorization](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Devise-CanCan-Authentication-Authorization)
 * [Upgrading Redactor Wysiwyg](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Upgrading-Redactor-Wysiwyg)
