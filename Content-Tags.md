@@ -344,23 +344,6 @@ This will render, e.g.
 
 Another navigation tag for rendering the previous and next sibling links relative to the current page.
 
-# To customize your siblings style, add a 'siblings' id to your CSS, e.g
-# #siblings {
-#   color: #006633;
-#   font-family: Verdana, Arial, Helvetica, sans-serif;
-#   font-size: 95%;
-#   margin-top: 12px;
-#   margin-bottom: 4px;
-#   font-style: italic;
-# }
-# and/or pass in style overrides with the 'style' parameter (see above)
-#
-# To exclude siblings, list their slugs with the 'exclude' parameter
-# as comma-delimited string, e.g. as above - exclude: "404-page, search-page"
-#
-# style and exclude parameters are optional
-
-
 ```
 {{ cms:siblings }}
 # or, with optional style and exclude parameters:
