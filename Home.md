@@ -50,7 +50,7 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
 * [Using CacheSweeper to Inform Updates or to Clear Caches](//github.com/avonderluft/occams/wiki/HowTo:-Using-CacheSweeper-to-Inform-Updates-or-to-Clear-Caches)
 * [Fixing inaccessible routes](//github.com/avonderluft/occams/wiki/HowTo:-Fix-Inaccessible-Routes)
 * [Devise CanCan Authentication/Authorization](//github.com/avonderluft/occams/wiki/HowTo:-Devise-CanCan-Authentication-Authorization)
-* [Upgrading Redactor Wysiwyg](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Upgrading-Redactor-Wysiwyg)
+* [Upgrading Redactor Wysiwyg](//github.com/avonderluft/occams/wiki/HowTo:-Upgrading-Redactor-Wysiwyg)
 * [Deploying Comfy App to Heroku](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Deploying-Comfy-App-to-Heroku)
 * [Render Non-Comfy Models as Pages](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Render-Non-Comfy-Models-as-Pages)
 * [Handle SVG File Uploads](//github.com/comfy/comfortable-mexican-sofa/wiki/HowTo:-Handle-SVG-File-Uploads)
