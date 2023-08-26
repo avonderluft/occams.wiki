@@ -33,6 +33,8 @@ ocCaM'S, pronounced "AH-kums" is a nod to [Occam's Razor](https://en.wikipedia.o
   * [PageFileLink](//github.com/avonderluft/occams/wiki/Content-Tags#pagefilelink)
   * [Asset](//github.com/avonderluft/occams/wiki/Content-Tags#asset)
   * [Audio](//github.com/avonderluft/occams/wiki/Content-Tags#audio)
+  * [Breadcrumbs](//github.com/avonderluft/occams/wiki/Content-Tags#breadcrumbs)
+  * [Siblings](//github.com/avonderluft/occams/wiki/Content-Tags#siblings)
 * [Translations](//github.com/avonderluft/occams/wiki/Translations)
 * [Revisions](//github.com/avonderluft/occams/wiki/Revisions)
 * [Categories](//github.com/avonderluft/occams/wiki/Categories)
