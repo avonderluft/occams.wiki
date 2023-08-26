@@ -342,5 +342,52 @@ This will render, e.g.
 
 ### Siblings
 
-Another navigation tag
+Another navigation tag for rendering the previous and next sibling links relative to the current page.
+
+# To customize your siblings style, add a 'siblings' id to your CSS, e.g
+# #siblings {
+#   color: #006633;
+#   font-family: Verdana, Arial, Helvetica, sans-serif;
+#   font-size: 95%;
+#   margin-top: 12px;
+#   margin-bottom: 4px;
+#   font-style: italic;
+# }
+# and/or pass in style overrides with the 'style' parameter (see above)
+#
+# To exclude siblings, list their slugs with the 'exclude' parameter
+# as comma-delimited string, e.g. as above - exclude: "404-page, search-page"
+#
+# style and exclude parameters are optional
+
+
+```
+{{ cms:siblings }}
+# or, with optional style and exclude parameters:
+{{ cms:siblings style: "font-style: italic", exclude: "404-page, search-page" }}
+```
+
+To customize your siblings style, add a 'siblings' id to your CSS, e.g
+
+```cms
+#siblings {
+  color: #006633;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 95%;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-style: italic;
+}
+```
+
+and/or pass in style overrides with the 'style' parameter, as above.
+
+To exclude siblings, list their slugs with the 'exclude' parameter
+as comma-delimited string, e.g. as above - exclude: "404-page, search-page"
+
+This will render, e.g.
+
+```html
+<div id="siblings"><a href=/poiemata/the-good-shepherd>The Good Shepherd</a> &laquo;&nbsp;<em>Previous</em> &bull; <em>Next</em>&nbsp;&raquo; <a href=/poiemata/living-word>Living Word</a></div>
+```
 
