@@ -18,6 +18,7 @@
 * [{{ cms:asset }}](#asset)
 * [{{ cms:audio }}](#audio)
 * [{{ cms:breadcrumbs }}](#breadcrumbs)
+* [{{ cms:children }}](#children)
 * [{{ cms:siblings }}](#siblings)
 
 Content tags have this structure: `{{ cms:tag_name params }}`. Always wrapped
@@ -310,6 +311,7 @@ and/or pass in style overrides with the 'style' parameter, e.g.
 ```
 {{ cms:audio "path/to/audio", style: "height: 22px; width: 80%" }}
 ```
+
 ### Breadcrumbs
 
 A navigation tag for rendering breadcrumb links to current page.
@@ -342,6 +344,38 @@ This will render, e.g.
 <div id="breadcrumbs"><a href=/>Home</a> &raquo; <a href=/poiemata>Poiemata</a> &raquo; The Good Shepherd</div>
 ```
 
+### Children
+
+Another navigation tag for rendering an unordered list of links to the children of the current page
+
+```
+{{ cms:children }}
+{{ cms:children style: "font-weight: bold", exclude: "404-page, search-page" }}
+```
+
+To customize your children style, add a 'children' id to your CSS, e.g
+
+```css
+#children {
+  color: #006633;
+  font-size: 90%;
+  margin-bottom: 4px;
+  font-style: italic;
+}
+```
+
+and/or pass in style overrides with the 'style' parameter, as in example above.
+To exclude children, list their slugs with the 'exclude' parameter
+as comma-delimited string, e.g. as above - exclude: "404-page, search-page"
+
+This will render, e.g.
+
+```html
+<style>#children {font-weight: bold}</style><ul id=\"children\">\
+<li><a href=/parent/child1>Child1</a></li><li><a href=/parent/child2>Child2</a></li>\
+<li><a href=/parent/child3>Child3</a></li><li><a href=/parent/child4>Child4</a></li></ul>
+```
+
 ### Siblings
 
 Another navigation tag for rendering the previous and next sibling links relative to the current page.
@@ -354,12 +388,10 @@ Another navigation tag for rendering the previous and next sibling links relativ
 
 To customize your siblings style, add a 'siblings' id to your CSS, e.g
 
-```cms
+```css
 #siblings {
   color: #006633;
-  font-family: Verdana, Arial, Helvetica, sans-serif;
   font-size: 95%;
-  margin-top: 12px;
   margin-bottom: 4px;
   font-style: italic;
 }
