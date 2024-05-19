@@ -15,6 +15,7 @@
 * [{{ cms:partial }}](#partial)
 * [{{ cms:file_link }}](#filelink)
 * [{{ cms:page_file_link }}](#pagefilelink)
+* [{{ cms:image }}](#image)
 * [{{ cms:asset }}](#asset)
 * [{{ cms:audio }}](#audio)
 * [{{ cms:breadcrumbs }}](#breadcrumbs)
@@ -267,6 +268,18 @@ the context of the page) like so:
 ```
 {{ cms:page_file_link graphic }}
 {{ cms:page_file_link attachments, filename: "cat.jpg" }}
+```
+### Image
+
+```
+{{ cms:image file_label }}
+```
+
+This tag is a subset of the `file_link` tag, but specifically for images
+To style your image, create a class and include it in the tag, e.g. 
+
+```
+{{ cms:image file_label class myclass }}
 ```
 
 ### Asset
