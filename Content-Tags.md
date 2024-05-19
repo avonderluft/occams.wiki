@@ -275,8 +275,7 @@ the context of the page) like so:
 {{ cms:image file_label }}
 ```
 
-This tag is a subset of the `file_link` tag, but specifically for images
-To style your image, create a class and include it in the tag, e.g. 
+This tag is a subset of the `file_link` tag, but specifically for images.  To style your image, create a class and include it in the tag, e.g. 
 
 ```
 {{ cms:image file_label class myclass }}
